@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "depscan"
+version = "0.1.0"
+description = "Escáner de dependencias vulnerables usando la API de OSV, sin dependencias externas."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Depscan contributors" }]
+keywords = ["dependencies", "osv", "security", "sbom", "sca"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+depscan = "depscan.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["depscan*"]
